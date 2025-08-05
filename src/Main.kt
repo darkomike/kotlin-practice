@@ -1,14 +1,22 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
-    val name = "Kotlin"
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    println("Hello, $name!")
 
-    for (i in 1..5) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        println("i = $i")
-    }
+    //strings
+    val name = "Kotlin"
+    val singleChar : Char = 'A'
+
+    //whole numbers
+    val number1 : Byte = 18
+    val number2 : Short = 18
+    val number3 : Int = 18
+    val number4 : Long = 18L
+
+    //decimal number
+    val singlePrecision :Float = 18.0F
+    val doublePrecision : Double = 2.3;
+
+    //boolean
+    val isBoy = true
+
 }
