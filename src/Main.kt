@@ -18,5 +18,20 @@ fun main() {
 
     //boolean
     val isBoy = true
+    val age = 18
+
+    val controlFLow = if (isBoy) {
+        println("Yes you are a boy")
+        true
+    }
+    else if (isBoy==false){
+        println("You are a girl")
+        false
+    }
+    else {
+        println("Gender Unknown")
+        false
+    }
+    println("$controlFLow")
 
 }
