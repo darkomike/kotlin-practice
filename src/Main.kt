@@ -1,40 +1,24 @@
-fun main() {
+fun main(args: Array<String>) {
 
-    //For loops
-    for (i in 1..10){
-        println("I is $i")
-    }
+    var number = 1
+    val lastNumber = 20
+    var evenNumberCount = 0
 
-    for (i in 10 until 20){
-        println("I is $i")
-    }
-    for (i in 30 downTo 20){
-        println("I is $i")
-    }
+    while (number <= lastNumber){
+        number++
 
-    for (i in 30 until 50 step 2){
-        println("I is $i")
-    }
-
-    //While Loops
-    var number = 0
-    outer@ while (number<10){
-        if (number==7){
-            continue@outer
-        }else {
-            break@outer
+        if(!isEvenNumber(number)){
+            continue
         }
-        println(number)
-        number++
+        evenNumberCount++
+        println("Even number: $number")
     }
-
-    do {
-        number++
-        println(number)
-    }while (number< 20)
+    println("Even number count: $evenNumberCount")
 
 }
 
+
+fun isEvenNumber(number: Int): Boolean = (2%number)==0
 
 
 
