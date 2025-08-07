@@ -1,52 +1,41 @@
 fun main() {
 
-    sayHello("Michael",22)
-
-    val hasInternetConnection = false
-
-    if (hasInternetConnection){
-        getData("Some data")
-    }
-    else {
-        showMessage()
+    //For loops
+    for (i in 1..10){
+        println("I is $i")
     }
 
-    getMaxInteger(2,3)
-    sendMessage(name= "Michael",message = "I want to sleep for some minutes.")
-    println("The sum is ${sumOne(1,2,3,4,5,5,6,7,7)}")
-    println("The sum is ${printNumbers(1,2,3,4,5,5,6,7,7)}")
-}
-
-fun sendMessage(name: String = "User", message: String = ""){
-    println{"Hello $name, your message is $message"}
-}
-
-fun sumOne (vararg numbers: Int ): Int{
-    var sum = 0
-    for (number in numbers){
-        sum += number
+    for (i in 10 until 20){
+        println("I is $i")
     }
-    return sum
+    for (i in 30 downTo 20){
+        println("I is $i")
+    }
+
+    for (i in 30 until 50 step 2){
+        println("I is $i")
+    }
+
+    //While Loops
+    var number = 0
+    outer@ while (number<10){
+        if (number==7){
+            continue@outer
+        }else {
+            break@outer
+        }
+        println(number)
+        number++
+    }
+
+    do {
+        number++
+        println(number)
+    }while (number< 20)
+
 }
 
-fun printNumbers(vararg  numbers: Int){
-    numbers.forEach { println(it) }
-}
 
-fun sayHello(name:String, age:Int){
-    println("Hello $name!, You age is $age")
-}
 
-fun getData(data:String){
-    println("Your data is ")
-}
 
-fun showMessage(){
-    println("There is no internet.")
-}
-
-fun getMaxInteger(a:Int,b:Int):Int {
-    val max = if (a>b) a else b
-    return  max
-}
 
